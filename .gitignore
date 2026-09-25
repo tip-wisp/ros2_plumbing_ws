@@ -1,0 +1,16 @@
+# ROS2 编译产物
+build/
+install/
+log/
+
+# VSCode配置缓存
+.vscode/
+*.swp
+*.swo
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 临时文件
+*~
