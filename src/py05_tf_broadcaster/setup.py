@@ -24,7 +24,9 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'demo01_tf_static_broadcaster_py = py05_tf_broadcaster.demo01_tf_static_broadcaster_py:main'
+            'demo01_tf_static_broadcaster_py = py05_tf_broadcaster.demo01_tf_static_broadcaster_py:main',
+            'demo02_tf_dynamic_broadcaster_py = py05_tf_broadcaster.demo02_tf_dynamic_broadcaster_py:main',
+            'demo03_tf_point_broadcaster_py = py05_tf_broadcaster.demo03_tf_point_broadcaster_py:main'
         ],
     },
 )
