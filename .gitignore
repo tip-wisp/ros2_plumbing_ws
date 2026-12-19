@@ -3,14 +3,19 @@ build/
 install/
 log/
 
-# VSCode配置缓存
-.vscode/
-*.swp
-*.swo
-
-# Python缓存
+# Python 缓存
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
 
-# 临时文件
-*~
+# C++ 编译中间文件
+*.o
+*.so
+*.a
+CMakeCache.txt
+CMakeFiles/
+
+# 编辑器配置
+.vscode/
+.idea/
